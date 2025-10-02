@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+
+.header-1{
+
+    font-family:"Russo One";
+    color: rgb(255, 255, 255);
+    text-align: center;
+    align-items: center;
+    font-size: 40px;
+}
+
+.div-line{
+
+    width:200px;
+    background:black;
+}
+
+
+
+body{
+
+    background-image: url('Untitled\ design.png'); 
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: 120%;
+    margin: 0px;
+} 
+
+.button-2{
+
+    border-radius: 25px;
+    color: black;
+    background-color: rgb(0, 255, 76);
+    outline: black;
+    width: 250px;
+    height: 250px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.button-1{
+
+    border-radius: 25px;
+    color: black;
+    background-color: rgb(0, 255, 76);
+    outline: black;
+    padding: 50px 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    cursor: pointer;
+    transition: 1s;
+
+
+}
+
+
+.button-1:hover {
+
+    padding: 40px 40px;
+    box-shadow: 12px;
+    background-color: red;
+    
+}
+
+.p-1{
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    font-size: 17px;
+}
+
+
+
+.button-2:hover {
+
+    transform: scale(1.1);
+
+}
+
+
+
+ 
+.link-s{
+
+    color: rgb(0, 255, 0);  
+    font-family:Verdana, Geneva, Tahoma, sans-serif; 
+    font-size: 25px ;
+    
+}
+
+.sticky-nav{
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    display: flex;
+    background-color: green;
+    height: 49px;
+}
+.img-1{
+    border-radius: 25px;
+    transition: 0.3s;
+    margin: 100px;
+}
+
+.img-1:hover{
+    transform: scale(2.2);
+   
+}
+.h2{
+
+    color: white;
+
+}
+
+.div-1{
+    background-image: linear-gradient(yellow,orange);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.div-2{
+    background-color:#6f1a84;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.img-2{
+    border-radius: 25px;
+    
+    
+    text-decoration: none;
+}
+
+.h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.nav-bar{
+
+    align-items: center;
+}
+
+.searchInput{
+    width: 50px;
+    height: 50px;
+}
+
+.button-3{
+  padding: 40px 70px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  background-color: green;
+  font-family: "Russo One";
+}
+
+.button-3:hover{
+   transform: rotate(20deg);
+   
+
+  }
+
+.rectangle-sigma{
+    width: 210px;
+    height: 220px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    border-radius: 25px;
+    background-color: green;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+    color:greenyellow;
+    font-family: "Russo One";
+    backdrop-filter: blur(5px);
+    width: fit-content;
+    height: fit-content;
+    max-width: 210px;
+    margin-right: 10px;
+}
+
+.rectangle-sigma:hover{
+    transform: scale(1.2);
+}
+
+a{
+    text-align: center;
+    text-decoration: none;
+}
+
+.link-wrappr{
+    display: inline-block; /* Ensure the <a> element only takes up necessary space */
+    max-width: 210px; 
+}
+
+.FLDS{
+    border-radius: 25px;
+    width: 500px;
+    height: 50px;
+    font-size: 25px;
+    background-color: rgb(5, 255, 5);
+    backdrop-filter: blur(5px);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+   
+}
+
+.SEARCHIT{
+    border-radius: 25px;
+    width: 90px;
+    height: 70px;
+    background-color: rgb(5, 255, 5);
+    color: white;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.nav-bar ul{
+    list-style-type: none;
+    background-color: green;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+
+.nav-bar a{
+color: white;
+text-decoration: none;
+padding: 15px;
+display: block;
+text-align: center;
+transition: 0.5;
+
+}
+
+.nav-bar a:hover{
+    background-color: rgba(19, 237, 19, 0.945);
+    
+}
+
+.nav-bar li{
+    float:left;
+    font-family: "Russo One";
+    
+}
+
+.rectangle-sigma-2{
+    width: 600px;
+    height: 600px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    border-radius: 25px;
+    background-color: green;
+    display: grid;
+    justify-content: center;
+    align-items: center;    
+    transition: 0.3s;
+    color:greenyellow;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    backdrop-filter: blur(5px);
+    width: fit-content;
+    height: fit-content;
+    max-width: 210px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.rectangle-sigma-3{
+    width: 600px;
+    height: 600px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    border-radius: 25px;
+    background-color:green;
+    display: grid;
+    justify-content: center;
+    align-items: center;    
+    transition: 0.3s;
+    color:greenyellow;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    backdrop-filter: blur(5px);
+    width: fit-content;
+    height: fit-content;
+    max-width: 210px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.a-href{
+    font-size: 50px;
+    font-family: "Russo One";
+    animation: forwards;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    transition: 1s;
+    
+}
+.img:hover{
+   transform: scale(1.1);
+}
+
+
